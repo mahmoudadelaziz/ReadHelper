@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readable Text Viewer</title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ReadHelper</h1>
+            <p class="subtitle">Easier on your eyes, just paste and read here.<br>
+                Because most social apps are shit and don't care much about the user's experience.
+            </p>
+            <button id="openModalBtn">Paste Text to Read</button>
+        </header>
+
+        <div class="welcome-message" id="welcomeMessage">
+            <p>Click the button above to paste your text and start reading.</p>
+        </div>
+
+        <!-- CONTROLS PANEL (hidden until text is loaded) -->
+        <div class="controls" id="controls">
+            <div class="control-group">
+                <label for="fontSizeSlider">Font Size:</label>
+                <div class="slider-container">
+                    <input type="range" id="fontSizeSlider" min="12" max="32" value="18" step="1">
+                    <span class="font-size-value" id="fontSizeValue">18px</span>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label>Appearance:</label>
+                <div class="toggle-group">
+                    <button class="toggle-btn" id="darkModeBtn">Dark Mode</button>
+                    <button class="toggle-btn" id="boldBtn">Bold</button>
+                    <button class="toggle-btn" id="rtlBtn">LTR ↔ RTL</button>
+                    <button class="toggle-btn" id="newTextBtn">New Text</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- READING AREA (hidden until text is loaded) -->
+        <div class="reading-area" id="readingArea"></div>
+    </div>
+
+    <!-- MODAL (POPUP) FOR TEXT INPUT -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Paste Your Text</h2>
+                <button class="close-btn" id="closeModalBtn">&times;</button>
+            </div>
+            <textarea 
+                id="textInput" 
+                placeholder="Paste your text here... (Facebook posts, articles, or any text you want to read)"
+                autofocus
+            ></textarea>
+            <div class="modal-actions">
+                <button id="cancelBtn">Cancel</button>
+                <button id="loadTextBtn">Load Text</button>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
