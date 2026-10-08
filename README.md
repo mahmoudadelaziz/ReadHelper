@@ -2,7 +2,7 @@
 
 A lightweight, browser-based reading tool. Paste any text and read it in a clean, distraction-free environment with full control over how it looks.
 
-Built out of frustration with social apps that treat readability as an afterthought.
+I vibe-coded this out of frustration with social apps that treat readability as an afterthought.
 
 ---
 
